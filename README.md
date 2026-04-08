@@ -93,7 +93,3 @@ Contributions are welcome. Please follow standard Git workflow:
 2. Create a new branch
 3. Commit changes
 4. Submit a pull request
-
-## License
-
-This project is intended for educational and development purposes.
